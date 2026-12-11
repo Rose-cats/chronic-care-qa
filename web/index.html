@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>慢病知识问答</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/api-config.js"></script>
+  <script defer src="/vendor/markdown-it.js"></script>
+  <script defer src="/knowledge-ui.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="/"><span class="mark" aria-hidden="true">+</span> 慢病知识问答</a>
+      <div class="header-actions">
+        <nav class="site-nav" aria-label="主要导航">
+          <a href="/" aria-current="page">知识问答</a>
+          <a href="/topics">疾病专题</a>
+          <a href="/compare">知识对照</a>
+          <a href="/graph">知识图谱</a>
+        </nav>
+        <span id="mode" class="mode">正在连接</span>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="hero-kicker">CHRONIC CARE FIELD GUIDE</p>
+        <h1>查慢病、用药与日常管理</h1>
+        <p>查询常见慢病，阅读带来源的回答，也可以沿着同一个问题继续追问。</p>
+      </div>
+      <div class="metrics" id="metrics"></div>
+    </section>
+    <div class="workspace">
+      <section class="main-panel" aria-labelledby="ask-title">
+        <div class="chat-header">
+          <h2 id="ask-title">知识对话</h2>
+          <button id="new-chat" class="chat-action" type="button" disabled>新对话</button>
+        </div>
+        <div id="answer" class="chat-log" role="log" aria-label="对话消息">
+          <div class="chat-empty" hidden></div>
+        </div>
+        <form id="form">
+          <label for="question">你的问题</label>
+          <textarea id="question" maxlength="300" rows="2" required
+                    aria-describedby="input-hint" placeholder="想了解什么慢病知识？"></textarea>
+          <div class="controls">
+            <span id="input-hint">Enter 发送，Shift + Enter 换行<br>请勿输入姓名或病历号</span>
+            <button id="submit" type="submit">发送 <span aria-hidden="true">↗</span></button>
+          </div>
+        </form>
+        <section class="suggestions" aria-labelledby="suggestions-title">
+          <h3 id="suggestions-title">试试这些问题</h3>
+          <div class="examples">
+            <button type="button">糖尿病要查哪些指标？</button>
+            <button type="button">二甲双胍会拉肚子吗？</button>
+            <button type="button">在家怎么测血压？</button>
+            <button type="button">LDL偏高有什么含义？</button>
+            <button type="button">房颤怎么控制？</button>
+            <button type="button">慢性乙肝怎么预防？</button>
+            <button type="button">慢性心衰饮食怎么安排？</button>
+          </div>
+        </section>
+      </section>
+      <aside class="panel evidence-panel" aria-labelledby="evidence-title">
+        <h2 id="evidence-title">检索证据</h2>
+        <div id="evidence">
+          <div class="evidence-empty">
+            <p>提问后，这里会显示回答用到的图谱关系、文档片段和原文链接。</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <footer>仅供慢病科普参考，不能替代医生诊断、处方或个体化治疗。</footer>
+  </main>
+</body>
+</html>

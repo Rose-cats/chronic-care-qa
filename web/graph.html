@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>知识图谱 · 慢病知识问答</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/api-config.js"></script>
+  <script defer src="/knowledge-ui.js"></script>
+  <script defer src="/graph.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="/"><span class="mark" aria-hidden="true">+</span> 慢病知识问答</a>
+      <nav class="site-nav" aria-label="主要导航">
+        <a href="/">知识问答</a>
+        <a href="/topics">疾病专题</a>
+        <a href="/compare">知识对照</a>
+        <a href="/graph" aria-current="page">知识图谱</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero graph-hero">
+      <div class="hero-copy">
+        <p class="hero-kicker">EVIDENCE KNOWLEDGE GRAPH</p>
+        <h1>慢病知识图谱</h1>
+        <p>点击节点查看关系和证据，拖动可调整位置。悬停或聚焦节点可查看名称。</p>
+      </div>
+      <p id="graph-status" role="status">正在加载图谱…</p>
+    </section>
+    <div class="graph-workspace" id="graph-content" hidden>
+      <section class="graph-panel panel" aria-label="知识图谱节点">
+        <div class="graph-toolbar">
+          <ul id="graph-legend" class="graph-legend" aria-label="实体类别"></ul>
+          <div class="knowledge-actions">
+            <a href="/graph" id="graph-full" hidden>查看完整图谱</a>
+            <button id="graph-reset" class="graph-reset" type="button">重置布局</button>
+          </div>
+        </div>
+        <div class="graph-viewport" tabindex="0" aria-label="图谱画布">
+          <div id="graph-map" class="graph-map">
+            <canvas aria-hidden="true"></canvas>
+          </div>
+        </div>
+      </section>
+      <aside id="graph-details" class="panel graph-details" aria-live="polite">
+        <h2>节点详情</h2>
+        <p class="muted">点击图中的任意实体，查看相连的关系。</p>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

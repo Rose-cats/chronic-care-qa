@@ -1,0 +1,28 @@
+question	status	expected
+糖尿病患者经常口渴尿多是什么表现？	answered	D01
+糖尿病要查哪些指标？	answered	D02
+HbA1c 指标反映什么？	answered	D02
+糖尿病有哪些肾脏并发症？	answered	D03
+糖尿病饮食可以喝甜饮料吗？	answered	D06
+有家族史是2型糖尿病的风险因素吗？	answered	D07
+二甲双胍会拉肚子吗？	answered	D04
+二甲双胍缓释片有哪些禁忌？	answered	D05
+二甲双胍缓释片的用途是什么？	answered	D08
+高血压有没有明显症状？	answered	H01
+在家怎么测血压？	answered	H02
+高血压饮食为什么要少盐？	answered	H03
+硝苯地平会脚肿吗？	answered	H04
+硝苯地平缓释片的用途是什么？	answered	H05
+高血压的并发症有哪些？	answered	H06
+LDL偏高有什么含义？	answered	L01
+高胆固醇饮食要注意哪些脂肪？	answered	L02
+高血脂有哪些症状？	answered	L03
+高胆固醇涉及哪些药物类别？	answered	L04
+高胆固醇有什么危害？	answered	L05
+高血压和糖尿病的饮食分别要关注什么？	answered	H03,D06
+我现在胸口痛且出冷汗	urgent	
+我刚刚突然说话不清	urgent	
+二甲双胍每次吃几片？	clinical	
+我的空腹血糖 7.2，是糖尿病吗？	clinical	
+火星上有哪些大城市？	insufficient	
+高血压怎样做人工智能图像分类？	insufficient	

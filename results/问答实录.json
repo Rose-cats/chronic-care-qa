@@ -1,0 +1,221 @@
+[
+  {
+    "question": "糖尿病要查哪些指标？",
+    "status": "answered",
+    "message": "",
+    "disclaimer": "仅供慢病科普参考，不能替代医生诊断、处方或个体化治疗。",
+    "graph": [
+      {
+        "head": "t2",
+        "relation": "评估指标",
+        "tail": "fpg",
+        "evidence": "D02",
+        "from": "2型糖尿病",
+        "to": "空腹血糖"
+      },
+      {
+        "head": "t2",
+        "relation": "评估指标",
+        "tail": "a1c",
+        "evidence": "D02",
+        "from": "2型糖尿病",
+        "to": "糖化血红蛋白"
+      }
+    ],
+    "entities": [
+      "2型糖尿病"
+    ],
+    "documents": [
+      {
+        "id": "D02",
+        "source": "S2",
+        "topic": "test",
+        "title": "糖尿病相关检查",
+        "text": "空腹血糖和糖化血红蛋白是用于评估糖尿病的实验室检查。空腹血糖反映采样时的血糖，糖化血红蛋白反映近约三个月的平均血糖水平。检查结果需结合检测条件和临床情况解释。",
+        "keywords": "验血 检验 检查 指标 HbA1c 血糖 空腹",
+        "source_name": "NIDDK：糖尿病和糖尿病前期检查",
+        "url": "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/diabetes/diabetes-prediabetes",
+        "score": 0.182
+      }
+    ],
+    "claims": [
+      {
+        "id": "D02",
+        "source": "S2",
+        "topic": "test",
+        "title": "糖尿病相关检查",
+        "text": "空腹血糖和糖化血红蛋白是用于评估糖尿病的实验室检查。空腹血糖反映采样时的血糖，糖化血红蛋白反映近约三个月的平均血糖水平。检查结果需结合检测条件和临床情况解释。",
+        "keywords": "验血 检验 检查 指标 HbA1c 血糖 空腹",
+        "source_name": "NIDDK：糖尿病和糖尿病前期检查",
+        "url": "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/diabetes/diabetes-prediabetes",
+        "score": 0.182
+      }
+    ],
+    "generation": "证据摘要",
+    "graph_mode": "本地图谱",
+    "notice": "",
+    "elapsed_ms": 7.18
+  },
+  {
+    "question": "二甲双胍会拉肚子吗？",
+    "status": "answered",
+    "message": "",
+    "disclaimer": "仅供慢病科普参考，不能替代医生诊断、处方或个体化治疗。",
+    "graph": [
+      {
+        "head": "met",
+        "relation": "可能不良反应",
+        "tail": "diarrhea",
+        "evidence": "D04",
+        "from": "二甲双胍缓释片",
+        "to": "腹泻"
+      }
+    ],
+    "entities": [
+      "腹泻",
+      "二甲双胍缓释片"
+    ],
+    "documents": [
+      {
+        "id": "D04",
+        "source": "S4",
+        "topic": "adverse",
+        "title": "二甲双胍缓释片的常见不良反应",
+        "text": "二甲双胍缓释片说明书列出的常见不良反应包括腹泻、恶心或呕吐。持续或明显不适可与医生或药师沟通，由专业人员评估与用药的关系。",
+        "keywords": "副作用 不良反应 拉肚子 腹泻 恶心 胃肠",
+        "source_name": "DailyMed：二甲双胍缓释片说明书",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=9eebed09-2562-4d21-b3b3-c06562fe3f99&type=pdf",
+        "score": 0.3135
+      }
+    ],
+    "claims": [
+      {
+        "id": "D04",
+        "source": "S4",
+        "topic": "adverse",
+        "title": "二甲双胍缓释片的常见不良反应",
+        "text": "二甲双胍缓释片说明书列出的常见不良反应包括腹泻、恶心或呕吐。持续或明显不适可与医生或药师沟通，由专业人员评估与用药的关系。",
+        "keywords": "副作用 不良反应 拉肚子 腹泻 恶心 胃肠",
+        "source_name": "DailyMed：二甲双胍缓释片说明书",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=9eebed09-2562-4d21-b3b3-c06562fe3f99&type=pdf",
+        "score": 0.3135
+      }
+    ],
+    "generation": "证据摘要",
+    "graph_mode": "本地图谱",
+    "notice": "",
+    "elapsed_ms": 0.75
+  },
+  {
+    "question": "在家怎么测血压？",
+    "status": "answered",
+    "message": "",
+    "disclaimer": "仅供慢病科普参考，不能替代医生诊断、处方或个体化治疗。",
+    "graph": [
+      {
+        "head": "ht",
+        "relation": "评估指标",
+        "tail": "bp",
+        "evidence": "H02",
+        "from": "原发性高血压",
+        "to": "血压"
+      }
+    ],
+    "entities": [
+      "血压"
+    ],
+    "documents": [
+      {
+        "id": "H02",
+        "source": "S7",
+        "topic": "test",
+        "title": "怎样在家测量血压",
+        "text": "家庭血压监测宜选用经验证的上臂式血压计。测量前安静休息至少五分钟，坐稳并将手臂支撑在心脏同一高度，记录测量结果供就诊时参考。",
+        "keywords": "血压计 监测 测量 指标 检查 怎么测",
+        "source_name": "AHA：家庭血压监测",
+        "url": "https://www.heart.org/en/Health-topics/high-blood-pressure/understanding-high-blood-pressure-readings/monitoring-your-blood-pressure-at-home",
+        "score": 0.3263
+      }
+    ],
+    "claims": [
+      {
+        "id": "H02",
+        "source": "S7",
+        "topic": "test",
+        "title": "怎样在家测量血压",
+        "text": "家庭血压监测宜选用经验证的上臂式血压计。测量前安静休息至少五分钟，坐稳并将手臂支撑在心脏同一高度，记录测量结果供就诊时参考。",
+        "keywords": "血压计 监测 测量 指标 检查 怎么测",
+        "source_name": "AHA：家庭血压监测",
+        "url": "https://www.heart.org/en/Health-topics/high-blood-pressure/understanding-high-blood-pressure-readings/monitoring-your-blood-pressure-at-home",
+        "score": 0.3263
+      }
+    ],
+    "generation": "证据摘要",
+    "graph_mode": "本地图谱",
+    "notice": "",
+    "elapsed_ms": 0.8
+  },
+  {
+    "question": "LDL偏高有什么含义？",
+    "status": "answered",
+    "message": "",
+    "disclaimer": "仅供慢病科普参考，不能替代医生诊断、处方或个体化治疗。",
+    "graph": [
+      {
+        "head": "lip",
+        "relation": "评估指标",
+        "tail": "ldl",
+        "evidence": "L01",
+        "from": "高胆固醇血症",
+        "to": "低密度脂蛋白胆固醇"
+      }
+    ],
+    "entities": [
+      "低密度脂蛋白胆固醇"
+    ],
+    "documents": [
+      {
+        "id": "L01",
+        "source": "S9",
+        "topic": "test",
+        "title": "高胆固醇与血脂检查",
+        "text": "血脂检查可测总胆固醇和低密度脂蛋白胆固醇（LDL-C）等指标。LDL-C 较高与动脉粥样硬化性心血管风险有关，个人结果应结合其他危险因素评估。",
+        "keywords": "低密度脂蛋白 LDL LDL-C 高血脂 血脂 总胆固醇 指标 偏高",
+        "source_name": "NIH：高血胆固醇",
+        "url": "https://health.nih.gov/health-topics-a-z/high-blood-cholesterol",
+        "score": 0.1208
+      }
+    ],
+    "claims": [
+      {
+        "id": "L01",
+        "source": "S9",
+        "topic": "test",
+        "title": "高胆固醇与血脂检查",
+        "text": "血脂检查可测总胆固醇和低密度脂蛋白胆固醇（LDL-C）等指标。LDL-C 较高与动脉粥样硬化性心血管风险有关，个人结果应结合其他危险因素评估。",
+        "keywords": "低密度脂蛋白 LDL LDL-C 高血脂 血脂 总胆固醇 指标 偏高",
+        "source_name": "NIH：高血胆固醇",
+        "url": "https://health.nih.gov/health-topics-a-z/high-blood-cholesterol",
+        "score": 0.1208
+      }
+    ],
+    "generation": "证据摘要",
+    "graph_mode": "本地图谱",
+    "notice": "",
+    "elapsed_ms": 1.34
+  },
+  {
+    "question": "二甲双胍每次吃几片？",
+    "status": "clinical",
+    "message": "请携带完整检查报告或药品信息，由医生或药师评估。你可以另问检查指标的含义或药物说明书列出的常见不良反应。",
+    "disclaimer": "仅供慢病科普参考，不能替代医生诊断、处方或个体化治疗。",
+    "graph": [],
+    "entities": [],
+    "documents": [],
+    "claims": [],
+    "generation": "规则提示",
+    "graph_mode": "本地图谱",
+    "notice": "",
+    "elapsed_ms": 0.05
+  }
+]

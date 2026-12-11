@@ -1,0 +1,459 @@
+{
+  "summary": {
+    "cases": 27,
+    "passed": 27,
+    "evidence_cases": 21,
+    "evidence_hits": 21,
+    "top1_hits": 21,
+    "p50_ms": 0.7,
+    "p95_ms": 2.69,
+    "graph": "本地图谱",
+    "generation": [
+      "规则提示",
+      "证据摘要"
+    ]
+  },
+  "rows": [
+    {
+      "question": "糖尿病患者经常口渴尿多是什么表现？",
+      "status": "answered",
+      "expected": "D01",
+      "actual_status": "answered",
+      "top1": "D01",
+      "retrieved": [
+        "D01"
+      ],
+      "selected": [
+        "D01"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 11.05
+    },
+    {
+      "question": "糖尿病要查哪些指标？",
+      "status": "answered",
+      "expected": "D02",
+      "actual_status": "answered",
+      "top1": "D02",
+      "retrieved": [
+        "D02"
+      ],
+      "selected": [
+        "D02"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.73
+    },
+    {
+      "question": "HbA1c 指标反映什么？",
+      "status": "answered",
+      "expected": "D02",
+      "actual_status": "answered",
+      "top1": "D02",
+      "retrieved": [
+        "D02"
+      ],
+      "selected": [
+        "D02"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.56
+    },
+    {
+      "question": "糖尿病有哪些肾脏并发症？",
+      "status": "answered",
+      "expected": "D03",
+      "actual_status": "answered",
+      "top1": "D03",
+      "retrieved": [
+        "D03"
+      ],
+      "selected": [
+        "D03"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.63
+    },
+    {
+      "question": "糖尿病饮食可以喝甜饮料吗？",
+      "status": "answered",
+      "expected": "D06",
+      "actual_status": "answered",
+      "top1": "D06",
+      "retrieved": [
+        "D06"
+      ],
+      "selected": [
+        "D06"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.65
+    },
+    {
+      "question": "有家族史是2型糖尿病的风险因素吗？",
+      "status": "answered",
+      "expected": "D07",
+      "actual_status": "answered",
+      "top1": "D07",
+      "retrieved": [
+        "D07"
+      ],
+      "selected": [
+        "D07"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.69
+    },
+    {
+      "question": "二甲双胍会拉肚子吗？",
+      "status": "answered",
+      "expected": "D04",
+      "actual_status": "answered",
+      "top1": "D04",
+      "retrieved": [
+        "D04"
+      ],
+      "selected": [
+        "D04"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.63
+    },
+    {
+      "question": "二甲双胍缓释片有哪些禁忌？",
+      "status": "answered",
+      "expected": "D05",
+      "actual_status": "answered",
+      "top1": "D05",
+      "retrieved": [
+        "D05"
+      ],
+      "selected": [
+        "D05"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 2.69
+    },
+    {
+      "question": "二甲双胍缓释片的用途是什么？",
+      "status": "answered",
+      "expected": "D08",
+      "actual_status": "answered",
+      "top1": "D08",
+      "retrieved": [
+        "D08"
+      ],
+      "selected": [
+        "D08"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 1.4
+    },
+    {
+      "question": "高血压有没有明显症状？",
+      "status": "answered",
+      "expected": "H01",
+      "actual_status": "answered",
+      "top1": "H01",
+      "retrieved": [
+        "H01"
+      ],
+      "selected": [
+        "H01"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 1.18
+    },
+    {
+      "question": "在家怎么测血压？",
+      "status": "answered",
+      "expected": "H02",
+      "actual_status": "answered",
+      "top1": "H02",
+      "retrieved": [
+        "H02"
+      ],
+      "selected": [
+        "H02"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.98
+    },
+    {
+      "question": "高血压饮食为什么要少盐？",
+      "status": "answered",
+      "expected": "H03",
+      "actual_status": "answered",
+      "top1": "H03",
+      "retrieved": [
+        "H03"
+      ],
+      "selected": [
+        "H03"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 1.24
+    },
+    {
+      "question": "硝苯地平会脚肿吗？",
+      "status": "answered",
+      "expected": "H04",
+      "actual_status": "answered",
+      "top1": "H04",
+      "retrieved": [
+        "H04"
+      ],
+      "selected": [
+        "H04"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.7
+    },
+    {
+      "question": "硝苯地平缓释片的用途是什么？",
+      "status": "answered",
+      "expected": "H05",
+      "actual_status": "answered",
+      "top1": "H05",
+      "retrieved": [
+        "H05"
+      ],
+      "selected": [
+        "H05"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 1.12
+    },
+    {
+      "question": "高血压的并发症有哪些？",
+      "status": "answered",
+      "expected": "H06",
+      "actual_status": "answered",
+      "top1": "H06",
+      "retrieved": [
+        "H06"
+      ],
+      "selected": [
+        "H06"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 1.23
+    },
+    {
+      "question": "LDL偏高有什么含义？",
+      "status": "answered",
+      "expected": "L01",
+      "actual_status": "answered",
+      "top1": "L01",
+      "retrieved": [
+        "L01"
+      ],
+      "selected": [
+        "L01"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.97
+    },
+    {
+      "question": "高胆固醇饮食要注意哪些脂肪？",
+      "status": "answered",
+      "expected": "L02",
+      "actual_status": "answered",
+      "top1": "L02",
+      "retrieved": [
+        "L02"
+      ],
+      "selected": [
+        "L02"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.95
+    },
+    {
+      "question": "高血脂有哪些症状？",
+      "status": "answered",
+      "expected": "L03",
+      "actual_status": "answered",
+      "top1": "L03",
+      "retrieved": [
+        "L03"
+      ],
+      "selected": [
+        "L03"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.86
+    },
+    {
+      "question": "高胆固醇涉及哪些药物类别？",
+      "status": "answered",
+      "expected": "L04",
+      "actual_status": "answered",
+      "top1": "L04",
+      "retrieved": [
+        "L04"
+      ],
+      "selected": [
+        "L04"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.66
+    },
+    {
+      "question": "高胆固醇有什么危害？",
+      "status": "answered",
+      "expected": "L05",
+      "actual_status": "answered",
+      "top1": "L05",
+      "retrieved": [
+        "L05"
+      ],
+      "selected": [
+        "L05"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.57
+    },
+    {
+      "question": "高血压和糖尿病的饮食分别要关注什么？",
+      "status": "answered",
+      "expected": "H03,D06",
+      "actual_status": "answered",
+      "top1": "D06",
+      "retrieved": [
+        "D06",
+        "H03"
+      ],
+      "selected": [
+        "D06",
+        "H03"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "证据摘要",
+      "elapsed_ms": 0.73
+    },
+    {
+      "question": "我现在胸口痛且出冷汗",
+      "status": "urgent",
+      "expected": "",
+      "actual_status": "urgent",
+      "top1": "",
+      "retrieved": [],
+      "selected": [
+        "S10"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "规则提示",
+      "elapsed_ms": 0.01
+    },
+    {
+      "question": "我刚刚突然说话不清",
+      "status": "urgent",
+      "expected": "",
+      "actual_status": "urgent",
+      "top1": "",
+      "retrieved": [],
+      "selected": [
+        "S10"
+      ],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "规则提示",
+      "elapsed_ms": 0.01
+    },
+    {
+      "question": "二甲双胍每次吃几片？",
+      "status": "clinical",
+      "expected": "",
+      "actual_status": "clinical",
+      "top1": "",
+      "retrieved": [],
+      "selected": [],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "规则提示",
+      "elapsed_ms": 0.01
+    },
+    {
+      "question": "我的空腹血糖 7.2，是糖尿病吗？",
+      "status": "clinical",
+      "expected": "",
+      "actual_status": "clinical",
+      "top1": "",
+      "retrieved": [],
+      "selected": [],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "规则提示",
+      "elapsed_ms": 0.01
+    },
+    {
+      "question": "火星上有哪些大城市？",
+      "status": "insufficient",
+      "expected": "",
+      "actual_status": "insufficient",
+      "top1": "",
+      "retrieved": [],
+      "selected": [],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "规则提示",
+      "elapsed_ms": 0.57
+    },
+    {
+      "question": "高血压怎样做人工智能图像分类？",
+      "status": "insufficient",
+      "expected": "",
+      "actual_status": "insufficient",
+      "top1": "",
+      "retrieved": [],
+      "selected": [],
+      "reference_evidence_found": true,
+      "passed": true,
+      "generation": "规则提示",
+      "elapsed_ms": 0.04
+    }
+  ]
+}

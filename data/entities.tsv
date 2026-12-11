@@ -1,0 +1,338 @@
+id	kind	name	aliases
+t2	疾病	2型糖尿病	糖尿病|二型糖尿病|T2DM
+ht	疾病	原发性高血压	高血压
+lip	疾病	高胆固醇血症	高胆固醇|血脂异常|高血脂|高脂血症
+poly	症状	多饮多尿	口渴尿多|尿多|口渴
+blur	症状	视物模糊	看东西模糊|视力模糊
+none	症状	常无明显症状	无症状
+fpg	检验指标	空腹血糖	FPG
+a1c	检验指标	糖化血红蛋白	HbA1c|A1c
+bp	检验指标	血压	收缩压|舒张压
+ldl	检验指标	低密度脂蛋白胆固醇	LDL-C|LDL|低密度脂蛋白
+tc	检验指标	总胆固醇	总胆固醇偏高
+egfr	检验指标	估算肾小球滤过率	eGFR
+uacr	检验指标	尿白蛋白	尿微量白蛋白
+met	药物	二甲双胍缓释片	二甲双胍
+nif	药物	硝苯地平缓释片	硝苯地平|硝苯地平控释片|Procardia XL
+stat	药物	他汀类	他汀
+renal	疾病	重度肾功能不全	严重肾功能不全
+dkd	并发症	糖尿病肾病	糖尿病伤肾
+stroke	并发症	卒中	中风|脑卒中
+ascvd	并发症	动脉粥样硬化	
+diarrhea	症状	腹泻	拉肚子
+edema	症状	外周水肿	脚踝肿|脚肿
+sugar	饮食因素	含糖饮料	甜饮料
+salt	饮食因素	高钠饮食	重口味|高盐
+fat	饮食因素	饱和脂肪	肥肉
+family	高危因素	家族史	遗传
+weight	高危因素	超重	
+inactive	高危因素	身体活动不足	缺乏运动
+activity	管理措施	适量身体活动	适量运动|规律运动
+weightcare	管理措施	体重管理	健康体重
+bp_follow	管理措施	血压随访	血压记录
+lipid_follow	管理措施	血脂随访	复查血脂
+ator	药物	阿托伐他汀钙片	阿托伐他汀|立普妥|Lipitor
+asthma	疾病	支气管哮喘	哮喘|asthma
+copd	疾病	慢性阻塞性肺疾病	慢阻肺病|慢阻肺|COPD
+ckd	疾病	慢性肾脏病	慢性肾病|CKD
+gout	疾病	痛风	
+osteoporosis	疾病	骨质疏松症	骨质疏松
+hypothyroid	疾病	甲状腺功能减退症	甲状腺功能减退|甲状腺功能低下|甲减
+wheeze	症状	喘鸣	喘息
+sputum	症状	咳痰	慢性咳嗽
+spirometry	检验指标	肺功能检查	肺功能|肺量计|FEV1/FVC
+budesonide_formoterol	药物	布地奈德福莫特罗吸入气雾剂	布地奈德福莫特罗|布地奈德/福莫特罗|布地奈德-福莫特罗|Symbicort
+tiotropium	药物	噻托溴铵吸入喷雾剂	噻托溴铵|Spiriva Respimat|思力华
+asthma_plan	管理措施	哮喘行动计划	书面行动计划
+smoke	高危因素	烟草烟雾暴露	二手烟|烟草烟雾
+fresh_produce	饮食因素	水果和蔬菜	果蔬
+pulmonary_rehab	管理措施	肺康复	呼吸康复
+smoking_cessation	管理措施	戒烟	
+small_meals	饮食因素	少量多餐	
+sglt2	药物	SGLT2 抑制剂	钠葡萄糖协同转运蛋白2抑制剂|SGLT2
+dapagliflozin	药物	达格列净片	达格列净|Farxiga
+renal_follow	管理措施	肾病随访	肾病复查
+renal_nutrition	饮食因素	慢性肾病膳食	肾病膳食|肾病饮食
+uric_acid	检验指标	血尿酸	尿酸
+joint_pain	症状	关节红肿疼痛	关节肿痛|关节红肿
+colchicine	药物	秋水仙碱	
+allopurinol	药物	别嘌醇片	别嘌醇|Allopurinol
+purines	饮食因素	高嘌呤食物	嘌呤|动物内脏
+urate_control	管理措施	尿酸达标管理	降尿酸管理
+dxa	检验指标	双能 X 线骨密度检查	骨密度|DXA|DEXA
+fracture	并发症	脆性骨折	骨折
+alendronate	药物	阿仑膦酸钠片	阿仑膦酸钠|阿伦膦酸钠|Fosamax|福善美
+calcium_vitd	饮食因素	钙与维生素 D	钙和维生素D|补钙|维生素D
+fall_prevention	管理措施	防跌倒	防摔倒
+tsh	检验指标	促甲状腺激素	促甲状腺素|TSH
+ft4	检验指标	游离甲状腺素	FT4
+cold_intolerance	症状	怕冷	畏寒
+levothyroxine	药物	左甲状腺素钠片	左甲状腺素钠|左甲状腺素|左甲状腺激素钠|Synthroid
+iodine	饮食因素	碘摄入	高碘|海带|碘补充剂
+thyroid_follow	管理措施	甲状腺功能随访	复查甲功|甲状腺随访
+afib	疾病	心房颤动	房颤|非瓣膜性房颤|非瓣膜性心房颤动|AFib
+palpitations	症状	心悸	心慌|心跳不规则
+ecg	检验指标	心电图	动态心电图|ECG|EKG
+apixaban	药物	阿哌沙班片	阿哌沙班|Eliquis
+af_follow	管理措施	房颤随访	
+heart_diet	饮食因素	有益心脏的膳食	护心饮食
+obesity	疾病	肥胖症	肥胖|obesity
+bmi	检验指标	体质指数	BMI
+waist	检验指标	腰围	
+wegovy_injection	药物	司美格鲁肽注射液	诺和盈注射液|WEGOVY 注射剂|司美格鲁肽注射剂
+obesity_diet	饮食因素	改善膳食能量结构	控制总热量
+obesity_screen	管理措施	体重和腰围监测	监测体重
+cad_disease	疾病	冠心病	冠状动脉性心脏病|冠状动脉粥样硬化性心脏病|慢性冠脉综合征|慢性冠状动脉综合征|慢性冠状动脉疾病|CAD|CHD|CCD|CCS
+cad_angina	症状	劳力性心绞痛	稳定型心绞痛|活动时胸痛|运动后胸痛
+cad_ccta	检验指标	冠状动脉 CT 血管成像	冠脉CT|冠脉CTA|冠状动脉CTA|CCTA
+cad_amlodipine	药物	苯磺酸氨氯地平片	氨氯地平|苯磺酸氨氯地平|NORVASC|络活喜
+cad_diet	饮食因素	冠心病膳食中的饱和脂肪	饱和脂肪|饱和脂肪酸
+cad_rehab	管理措施	心脏康复	冠心病康复|心脏康复训练|心脏康复计划
+cad_prevent	管理措施	冠心病风险控制	血脂血压管理|冠心病预防
+hf_disease	疾病	慢性心力衰竭	慢性心衰|心功能不全|心衰|心力衰竭|HFrEF|HFpEF|HFmrEF
+hf_dyspnea	症状	活动或平卧时气短	活动后呼吸困难|平躺气短|端坐呼吸|平卧呼吸困难
+hf_edema	症状	下肢水肿	脚肿|脚踝肿|腿肿|踝部水肿
+hf_bnp	检验指标	B 型利钠肽	BNP|B型脑钠肽|脑钠肽
+hf_echo	检验指标	超声心动图	心脏彩超|心脏超声|射血分数|LVEF
+hf_empagliflozin	药物	恩格列净薄膜衣片	恩格列净|JARDIANCE|欧唐静
+hf_sodium	饮食因素	心衰膳食中的钠摄入	盐摄入|限钠|少盐|低钠饮食
+hf_weight	管理措施	每日体重和症状监测	心衰每天称重|心衰体重变化|心衰居家监测
+hf_prevent	管理措施	心衰危险因素管理	心衰预防|及早控制高血压糖尿病和肥胖
+hbv_disease	疾病	慢性乙型肝炎	慢性乙肝|慢性HBV感染|慢性乙型肝炎病毒感染|乙型肝炎|乙肝
+hbv_asymptomatic	症状	长期无明显症状	无症状|没有症状|没症状
+hbv_cirrhosis	并发症	肝硬化	肝脏硬化
+hbv_hcc	并发症	肝细胞癌	肝癌|HCC
+hbv_hbsag	检验指标	乙型肝炎表面抗原	乙肝表面抗原|HBsAg
+hbv_panel	检验指标	乙肝血清学三项筛查	乙肝三项筛查|HBsAg、抗-HBs及总抗-HBc
+hbv_dna	检验指标	乙肝病毒DNA	HBV DNA|乙肝病毒载量|病毒载量
+hbv_tenofovir	药物	替诺福韦	tenofovir
+hbv_entecavir	药物	恩替卡韦	entecavir
+hbv_taf	药物	富马酸丙酚替诺福韦片	VEMLIDY|丙酚替诺福韦|替诺福韦艾拉酚胺|TAF|tenofovir alafenamide
+hbv_alcohol	饮食因素	酒精	饮酒|喝酒|含酒精饮品
+hbv_balanced_diet	管理措施	均衡饮食	健康饮食|合理膳食
+hbv_followup	管理措施	专科随访与监测	定期复查|随访|肝癌监测|肝癌筛查
+hbv_vaccine	管理措施	接种乙型肝炎疫苗	乙肝疫苗|乙肝预防接种|出生剂次
+gerd_disease	疾病	胃食管反流病	GERD|胃食管反流|胃酸反流|反流病
+gerd_heartburn	症状	烧心	胃灼热|胸骨后烧灼感
+gerd_regurgitation	症状	反流	反酸|酸水反流|胃内容物反流
+gerd_endoscopy	检验指标	上消化道内镜	胃镜|内镜检查
+gerd_ph	检验指标	食管酸碱度监测	食管pH监测|食管反流监测
+gerd_ppi	药物	质子泵抑制剂	PPI|PPIs
+gerd_h2	药物	H2受体阻断剂	H2受体拮抗剂|H2阻滞剂
+gerd_antacid	药物	抗酸剂	抗酸药
+gerd_omeprazole	药物	奥美拉唑肠溶胶囊	奥美拉唑|omeprazole delayed-release capsules
+gerd_erosive	并发症	糜烂性食管炎	糜烂性反流性食管炎
+gerd_trigger_food	饮食因素	个人诱发食物和饮料	诱因食物|咖啡|高脂食物|巧克力|辛辣食物|薄荷|柑橘|番茄
+gerd_weight	管理措施	超重或肥胖者减重	减重|控制体重
+gerd_bed	管理措施	抬高床头	抬高头部|抬高头胸部
+gerd_meal_timing	管理措施	餐后至少三小时再躺下	避免睡前进食|睡前三小时不进食|夜间反流预防
+ra_disease	疾病	类风湿关节炎	类风湿性关节炎|类风湿|RA
+ra_stiffness	症状	关节晨僵	晨僵|早起关节僵硬
+ra_joint_swelling	症状	对称性关节肿痛	双手关节肿痛|手腕肿痛
+ra_rf	检验指标	类风湿因子	RF
+ra_ccp	检验指标	抗环瓜氨酸肽抗体	抗CCP抗体|抗CCP|抗环状瓜氨酸肽抗体|anti-CCP
+ra_dmard	药物	改善病情抗风湿药	DMARDs|改善病情抗风湿治疗|改善病情抗风湿药物
+ra_hcq	药物	硫酸羟氯喹片	硫酸羟氯喹|羟氯喹|羟氯喹片
+ra_med_diet	饮食因素	地中海式饮食	地中海饮食
+ra_review	管理措施	风湿科定期随访	类风湿复查|类风湿随访
+ra_flare	管理措施	缓解期由医生评估减药	类风湿预防复发|类风湿减药|类风湿停药
+pso_disease	疾病	银屑病	牛皮癣|斑块状银屑病|寻常型银屑病
+pso_scale	症状	银白色鳞屑性斑块	银白色鳞屑|皮肤厚斑|头皮斑块
+pso_exam	检验指标	皮肤、头皮及指甲检查	皮损检查|皮肤检查|头皮检查|指甲检查
+pso_biopsy	检验指标	皮肤活检	皮肤取样|皮肤组织活检
+pso_topical	药物	外用糖皮质激素和维生素 D 类似物	银屑病外用药|维生素D类似物|银屑病激素药膏
+pso_combination	药物	卡泊三醇与二丙酸倍他米松外用混悬液	卡泊三醇倍他米松外用混悬液|卡泊三醇和倍他米松混悬液|卡泊三醇倍他米松|卡泊三醇二丙酸倍他米松
+pso_diet	饮食因素	均衡饮食与体重管理	银屑病减重饮食|银屑病均衡饮食
+pso_moisturize	管理措施	银屑病保湿与复诊	日常保湿|皮肤保湿|银屑病复诊
+pso_triggers	管理措施	识别和减少银屑病加重诱因	银屑病预防复发|银屑病避免诱因|牛皮癣复发
+mp_85	疾病	帕金森病	帕金森
+mp_entity_002	症状	震颤	
+mp_entity_003	症状	肢体僵硬	
+mp_entity_004	症状	运动迟缓	
+mp_entity_005	症状	平衡或协调困难	
+mp_entity_006	检验指标	神经系统检查	
+mp_entity_007	管理措施	脑深部电刺激	
+mp_22	疾病	阿尔茨海默病	阿尔茨海默症|阿兹海默症
+mp_entity_009	症状	近期记忆减退	
+mp_entity_010	症状	在熟悉地点迷路	
+mp_entity_011	症状	语言能力下降	
+mp_entity_012	检验指标	认知功能评估	
+mp_entity_013	高危因素	高龄	
+mp_83	疾病	多发性硬化症	多发性硬化
+mp_entity_015	症状	复视	
+mp_entity_016	症状	肌无力	
+mp_entity_017	症状	麻木或针刺感	
+mp_entity_018	症状	疲劳	
+mp_entity_019	检验指标	脑或脊髓磁共振检查	
+mp_entity_020	检验指标	腰椎穿刺	
+mp_244	疾病	癫痫	羊角风
+mp_entity_022	症状	肌肉抽搐	
+mp_entity_023	症状	意识丧失	
+mp_entity_024	症状	异常感觉或行为	
+mp_entity_025	检验指标	脑部影像检查	
+mp_entity_026	药物	抗癫痫发作药物	
+mp_3157	疾病	偏头痛	
+mp_entity_028	症状	搏动性头痛	
+mp_entity_029	症状	恶心	
+mp_entity_030	症状	畏光	
+mp_entity_031	症状	畏声	
+mp_entity_032	高危因素	心理压力	
+mp_entity_033	高危因素	睡眠节律变化	
+mp_entity_034	高危因素	强光刺激	
+mp_entity_035	高危因素	漏餐	
+mp_32	疾病	纤维肌痛综合征	纤维肌痛
+mp_entity_037	症状	广泛性疼痛	
+mp_entity_038	症状	睡眠问题	
+mp_entity_039	症状	注意力困难	
+mp_entity_040	检验指标	疼痛分布和持续时间评估	
+mp_2784	疾病	睡眠呼吸暂停	睡眠呼吸暂停综合征
+mp_entity_042	症状	夜间呼吸暂停	
+mp_entity_043	症状	睡眠时喘气或憋醒	
+mp_entity_044	症状	响亮鼾声	
+mp_entity_045	检验指标	睡眠监测	
+mp_203	疾病	囊性纤维化	
+mp_entity_047	症状	呼吸困难	
+mp_entity_048	并发症	反复肺部感染	
+mp_entity_049	并发症	肺部损伤	
+mp_entity_050	检验指标	汗液检测	
+mp_entity_051	检验指标	遗传检测	
+mp_entity_052	管理措施	胸部物理治疗	
+mp_entity_053	管理措施	营养支持	
+mp_378	疾病	肺纤维化	
+mp_entity_055	症状	持续性干咳	
+mp_entity_056	症状	非刻意体重下降	
+mp_entity_057	检验指标	肺部影像检查	
+mp_entity_058	检验指标	肺组织活检	
+mp_entity_059	管理措施	氧疗	
+mp_3634	疾病	肺高血压	肺高压
+mp_entity_061	症状	头晕	
+mp_entity_062	症状	晕厥	
+mp_entity_063	检验指标	血氧测量	
+mp_entity_064	检验指标	心脏磁共振检查	
+mp_entity_065	并发症	心律失常	
+mp_entity_066	并发症	心包积液	
+mp_entity_067	并发症	肺动脉内血栓	
+mp_4083	疾病	外周动脉疾病	外周动脉病
+mp_entity_069	症状	步行时腿痛	
+mp_entity_070	症状	下肢麻木	
+mp_entity_071	症状	足部伤口愈合缓慢	
+mp_entity_072	高危因素	主动吸烟	
+mp_4931	疾病	主动脉瘤	
+mp_entity_074	症状	腹部搏动感	
+mp_entity_075	症状	背部疼痛	
+mp_entity_076	检验指标	主动脉超声	
+mp_entity_077	检验指标	主动脉断层影像检查	
+mp_119	疾病	克罗恩病	克隆氏病
+mp_entity_079	症状	腹痛	
+mp_entity_080	检验指标	血液检查	
+mp_entity_081	检验指标	粪便检查	
+mp_entity_082	检验指标	结肠镜检查	
+mp_entity_083	并发症	肠梗阻	
+mp_entity_084	并发症	肠道瘘管	
+mp_entity_085	并发症	脓肿	
+mp_entity_086	并发症	营养不良	
+mp_446	疾病	溃疡性结肠炎	溃结
+mp_entity_088	症状	血性腹泻	
+mp_entity_089	检验指标	乙状结肠镜检查	
+mp_614	疾病	肠易激综合征	IBS
+mp_entity_091	症状	腹胀	
+mp_entity_092	症状	便秘	
+mp_entity_093	管理措施	饮食调整	
+mp_entity_094	管理措施	压力管理	
+mp_897	疾病	乳糜泻	麸质敏感性肠病
+mp_entity_096	检验指标	小肠活检	
+mp_entity_097	饮食因素	麸质	
+mp_entity_098	管理措施	无麸质饮食	
+mp_1339	疾病	1型糖尿病	一型糖尿病|T1DM
+mp_entity_100	检验指标	血糖检测	
+mp_entity_101	药物	胰岛素	
+mp_entity_102	管理措施	指尖血糖监测	
+mp_entity_103	管理措施	持续葡萄糖监测	
+mp_6177	疾病	甲状腺功能亢进	甲亢|甲状腺功能亢进症
+mp_entity_105	症状	怕热	
+mp_entity_106	症状	多汗	
+mp_entity_107	检验指标	甲状腺激素检测	
+mp_entity_108	检验指标	甲状腺抗体检测	
+mp_entity_109	药物	抗甲状腺药物	
+mp_1250	疾病	骨关节炎	退行性关节炎
+mp_entity_111	症状	活动时关节痛	
+mp_entity_112	症状	关节僵硬	
+mp_entity_113	症状	关节肿胀	
+mp_entity_114	症状	关节活动受限	
+mp_entity_115	检验指标	关节 X 线检查	
+mp_entity_116	高危因素	关节损伤史	
+mp_143	疾病	强直性脊柱炎	
+mp_entity_118	检验指标	脊柱影像检查	
+mp_entity_119	管理措施	物理治疗	
+mp_82	疾病	系统性红斑狼疮	红斑狼疮|SLE
+mp_entity_121	症状	面部蝶形红斑	
+mp_entity_122	症状	光敏感	
+mp_entity_123	症状	关节疼痛	
+mp_entity_124	检验指标	抗核抗体	
+mp_entity_125	检验指标	血常规	
+mp_entity_126	检验指标	补体检测	
+mp_entity_127	检验指标	尿液检查	
+mp_918	疾病	干燥综合征	舍格伦综合征
+mp_entity_129	症状	干眼	
+mp_entity_130	症状	口干	
+mp_entity_131	检验指标	泪液分泌检查	
+mp_entity_132	检验指标	唾液腺功能评估	
+mp_entity_133	药物	人工泪液	
+mp_1215	疾病	湿疹	
+mp_entity_135	症状	皮肤干燥	
+mp_entity_136	症状	皮肤瘙痒	
+mp_entity_137	症状	皮疹	
+mp_entity_138	管理措施	皮肤屏障护理	
+mp_entity_139	管理措施	皮肤光疗	
+mp_42	疾病	青光眼	
+mp_entity_141	症状	周边视野缩小	
+mp_entity_142	检验指标	眼压测量	
+mp_entity_143	检验指标	视野检查	
+mp_entity_144	检验指标	视神经检查	
+mp_entity_145	并发症	失明	
+mp_116	疾病	白内障	
+mp_entity_147	症状	色彩感知减弱	
+mp_entity_148	症状	眩光	
+mp_entity_149	症状	夜间视物困难	
+mp_entity_150	检验指标	视力检查	
+mp_entity_151	检验指标	散瞳眼科检查	
+mp_entity_152	管理措施	白内障手术	
+mp_313	疾病	年龄相关性黄斑变性	老年性黄斑变性|年龄相关性黄斑病变
+mp_entity_154	症状	中央视物模糊	
+mp_entity_155	症状	视物变形	
+mp_entity_156	症状	中央视野暗区	
+mp_entity_157	检验指标	眼底影像检查	
+mp_243	疾病	子宫内膜异位症	内异症
+mp_entity_159	症状	痛经	
+mp_entity_160	症状	慢性盆腔痛	
+mp_entity_161	症状	性交痛	
+mp_entity_162	检验指标	盆腔检查	
+mp_entity_163	检验指标	盆腔影像检查	
+mp_entity_164	检验指标	腹腔镜检查	
+mp_entity_165	并发症	生育困难	
+mp_5912	疾病	多囊卵巢综合征	多囊卵巢|PCOS
+mp_entity_167	症状	月经不规律	
+mp_entity_168	症状	体毛增多	
+mp_entity_169	症状	痤疮样皮损	
+mp_entity_170	检验指标	生殖激素检测	
+mp_entity_171	检验指标	盆腔超声	
+mp_6196	疾病	良性前列腺增生	前列腺良性增生|BPH
+mp_entity_173	症状	尿线细弱或断续	
+mp_entity_174	症状	尿频	
+mp_entity_175	症状	尿急	
+mp_entity_176	症状	夜尿增多	
+mp_entity_177	检验指标	直肠指检	
+mp_entity_178	并发症	尿潴留	
+mp_entity_179	并发症	尿路感染	
+mp_entity_180	并发症	膀胱结石	
+mp_4239	疾病	地中海贫血	地贫
+mp_entity_182	症状	生长缓慢	
+mp_entity_183	症状	青春期发育延迟	
+mp_entity_184	管理措施	输血	
+mp_entity_185	管理措施	去铁治疗	
+mp_1220	疾病	血色病	
+mp_entity_187	检验指标	铁过载评估	
+mp_entity_188	管理措施	治疗性放血	
+mp_1274	疾病	间质性膀胱炎	膀胱疼痛综合征
+mp_entity_190	症状	膀胱区域疼痛	
+mp_entity_191	检验指标	膀胱疼痛鉴别评估	

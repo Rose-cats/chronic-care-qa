@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>慢病知识库</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/api-config.js"></script>
+  <script defer src="/knowledge-ui.js"></script>
+  <script defer src="/knowledge.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="/"><span class="mark" aria-hidden="true">+</span> 慢病知识问答</a>
+      <nav class="site-nav" aria-label="主要导航">
+        <a href="/">知识问答</a>
+        <a href="/topics">疾病专题</a>
+        <a href="/compare">知识对照</a>
+        <a href="/graph">知识图谱</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero knowledge-hero">
+      <div class="hero-copy">
+        <p class="hero-kicker">CHRONIC CARE COMPENDIUM</p>
+        <h1 id="knowledge-title">慢病知识库</h1>
+        <p id="knowledge-intro"></p>
+      </div>
+      <p class="muted knowledge-status" id="knowledge-status" role="status">正在加载知识库…</p>
+    </section>
+    <div id="topics-view" class="topics-workspace" hidden>
+      <aside class="panel" aria-labelledby="disease-list-title">
+        <h2 id="disease-list-title">疾病目录</h2>
+        <label for="disease-search">按名称或别名搜索</label>
+        <input id="disease-search" class="knowledge-field" type="search" placeholder="如高血压、T2DM">
+        <p id="disease-count" class="muted" role="status"></p>
+        <ul id="disease-list" class="disease-list"></ul>
+      </aside>
+      <div id="disease-detail"></div>
+    </div>
+    <div id="compare-view" hidden>
+      <div class="panel compare-controls">
+        <div>
+          <label for="compare-kind">对照类型</label>
+          <select id="compare-kind" class="knowledge-field">
+            <option value="疾病">疾病</option>
+            <option value="检验指标">检查项目</option>
+          </select>
+        </div>
+        <div>
+          <label for="compare-left">左侧项目</label>
+          <select id="compare-left" class="knowledge-field"></select>
+        </div>
+        <div>
+          <label for="compare-right">右侧项目</label>
+          <select id="compare-right" class="knowledge-field"></select>
+        </div>
+      </div>
+      <div id="comparison"></div>
+    </div>
+    <footer>仅供慢病科普参考，不能替代医生诊断、处方或个体化治疗。</footer>
+  </main>
+</body>
+</html>
